@@ -6,7 +6,6 @@ I'm an undergraduate student at IIT Guwahati pursuing a B.Tech in Engineering Ph
 - [shell clone](https://github.com/kartikey-6141/codecrafters-shell-c) | Developing a custom UNIX shell clone in **C**. 
 - [Pong recreation](https://github.com/kartikey-6141/Pong) | Programming core game loops and mechanics, including a 2D Pong recreation. 
 - Maintaining and tweaking my Linux setup.
-- Developing an indie website and hosting on neocities. 
 
 ### 🌱 What I'm currently learning
 - Deepening my knowledge of game design.
