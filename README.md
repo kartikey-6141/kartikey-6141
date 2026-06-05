@@ -19,4 +19,4 @@ I'm an undergraduate student at IIT Guwahati pursuing a B.Tech in Engineering Ph
 
 ### 📫 Let's Connect
 * **[LinkedIn](https://www.linkedin.com/in/kartikey-dhiman-19a20938a/)**
-* **[Email](kartikey.6141@gmail.com):**
+* **[Email](kartikey.6141@gmail.com)**
