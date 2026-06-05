@@ -18,5 +18,5 @@ I'm an undergraduate student at IIT Guwahati pursuing a B.Tech in Engineering Ph
 * **Environment:** Linux, UNIX utilities, Unity, Unreal, Godot
 
 ### 📫 Let's Connect
-* **LinkedIn:** [Your LinkedIn URL]
+* **LinkedIn:** [https://www.linkedin.com/in/kartikey-dhiman-19a20938a/]
 * **Email:** [kartikey.6141@gmail.com]
