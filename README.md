@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Kartikey 👋
 
-<!--
-**kartikey-6141/kartikey-6141** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an undergraduate student at IIT Guwahati pursuing a B.Tech in Engineering Physics. I enjoy exploring low-level systems, building interactive games, and diving into DIY projects.
 
-Here are some ideas to get you started:
+### 🔭 What I'm currently working on
+- Developing a custom UNIX shell clone in **C** to better.
+- Programming core game loops and mechanics, including a 2D Pong recreation.
+- Maintaining and tweaking my Linux setup.
+- Developing an indie website to host on neocities. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 What I'm currently learning
+- Deepening my knowledge of **GDScript** and game design
+- Studying the Japanese language.
+- Practicing figure drawing, sketching and getting started with digital art.
+
+### 🛠️ Languages & Tools
+* **Programming:** C, C++, C#, GDScript
+* **Environment:** Linux, UNIX utilities, Unity, Unreal, Godot
+
+### 📫 Let's Connect
+* **LinkedIn:** [Your LinkedIn URL]
+* **Email:** [kartikey.6141@gmail.com]
